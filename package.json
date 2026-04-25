@@ -35,7 +35,7 @@
     "@types/node": "25.3.5",
     "@types/react": "19.2.14",
     "autoprefixer": "^10.4.27",
-    "postcss": "^8.5.8",
+    "postcss": "^8.5.10",
     "tailwindcss": "^4.2.1",
     "typescript": "5.9.3"
   }
